@@ -34,3 +34,8 @@ add_principal identifier.fivem:530821 group.admin #bazq
 add_principal identifier.discord:345199311820292097 group.admin #bazq
 add_principal identifier.license:YOUR_HEX_HERE group.admin
 ```
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](file:///d:/bazq/basez/txData/Qbox_4AEC51.base/resources/%5Bretrostore%5D/rs_paddock_entitysetchanger/LICENSE) file for details. Created by **bazq**.
+
