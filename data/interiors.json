@@ -1,18 +1,18 @@
 {
     "rs_paddock_def": {
         "entitySets": [],
-        "staticKey": "rs_paddock_def",
-        "coords": {
-            "y": -377.0193481445313,
-            "x": -2213.02587890625,
-            "z": 13.3428258895874
-        },
         "states": {
             "4th_turquoise": false,
-            "3rd_purple": true,
-            "2nd_yellow": false,
+            "1st_red": true,
+            "3rd_purple": false,
             "5th_darkred": false,
-            "1st_red": false
-        }
+            "2nd_yellow": false
+        },
+        "coords": {
+            "y": -377.0193481445313,
+            "z": 13.3428258895874,
+            "x": -2213.02587890625
+        },
+        "staticKey": "rs_paddock_def"
     }
 }
