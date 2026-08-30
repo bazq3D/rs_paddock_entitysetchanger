@@ -4,7 +4,7 @@ lua54 'yes'
 
 author 'bazq'
 description 'In-Game Interior Entity Set Manager and Editor'
-version '0.1.1'
+version '0.1.4'
 
 ui_page 'web/index.html'
 
